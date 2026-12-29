@@ -1,0 +1,16 @@
+# Datos descargados localmente
+*.parquet
+
+# Entornos virtuales y archivos de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Archivos locales del editor y sistema operativo
+.vscode/
+.DS_Store
+Thumbs.db
