@@ -1,6 +1,6 @@
 # Predicción de clics en publicidad digital (pCTR)
 
-Trabajo práctico integrador grupal de Machine Learning en Ads (UBA).
+Trabajo práctico grupal de Herramientas de Machine Learning en Ads (UBA).
 
 ## Objetivo
 
